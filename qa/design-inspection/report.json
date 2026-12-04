@@ -1,0 +1,1454 @@
+{
+ "url": "http://127.0.0.1:8941",
+ "at": "2026-11-30T06:28:31.418Z",
+ "allow": [
+  "few-pictures"
+ ],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 3,
+   "filled": [
+    0.54,
+    0.87,
+    0.93
+   ],
+   "motion": {
+    "elements": 8,
+    "css": 7,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 1829,
+     "screens": 2,
+     "words": 182,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 2,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 5,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 3,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Know what breaks.",
+     "words": 3,
+     "chars": 17,
+     "lines": 2,
+     "size": 129.6,
+     "vw": 9,
+     "font": "Body",
+     "weight": 600,
+     "tracking": -0.065,
+     "leading": 0.94,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.43,
+     "top": 140,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Know what breaks.",
+     "words": 3,
+     "lines": 2,
+     "size": 129.6,
+     "font": "Body"
+    },
+    "headings": [
+     {
+      "text": "Know what breaks.",
+      "words": 3,
+      "chars": 17,
+      "lines": 2,
+      "size": 129.6,
+      "vw": 9,
+      "font": "Body",
+      "weight": 600,
+      "tracking": -0.065,
+      "leading": 0.94,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 140,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "A change needs a clear trail.",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Body",
+      "weight": 600,
+      "tracking": -0.045,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 1117,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Start with what shipped.",
+      "words": 4,
+      "chars": 24,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Body",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.28,
+      "top": 1339,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "ContractLens",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 86,
+      "vw": 6,
+      "font": "Body",
+      "weight": 500,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.67,
+      "top": 1642,
+      "tag": "strong",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 4,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Body",
+       "share": 0.74,
+       "mono": false
+      },
+      {
+       "family": "Mono",
+       "share": 0.26,
+       "mono": true
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      20,
+      23,
+      64,
+      86,
+      130
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Body",
+      "size": 20,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.8
+     },
+     "measureChars": 42,
+     "max": {
+      "size": 129.6,
+      "vw": 9,
+      "font": "Body",
+      "text": "Know whatbreaks."
+     },
+     "monoShare": 0.26,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "Mono"
+     ],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.13,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f5f5f2",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.13,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#e7ebe4",
+       "top": 502,
+       "hsl": {
+        "h": 94,
+        "s": 0.15,
+        "l": 0.91
+       }
+      },
+      {
+       "color": "#3c1911",
+       "top": 502,
+       "hsl": {
+        "h": 11,
+        "s": 0.56,
+        "l": 0.15
+       }
+      },
+      {
+       "color": "#e5d3c3",
+       "top": 502,
+       "hsl": {
+        "h": 28,
+        "s": 0.4,
+        "l": 0.83
+       }
+      },
+      {
+       "color": "#e5e8e0",
+       "top": 1017,
+       "hsl": {
+        "h": 82,
+        "s": 0.15,
+        "l": 0.89
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#242726",
+       "share": 0.4
+      },
+      {
+       "color": "#303c30",
+       "share": 0.22
+      },
+      {
+       "color": "#626865",
+       "share": 0.17
+      },
+      {
+       "color": "#f5f5f2",
+       "share": 0.08
+      },
+      {
+       "color": "#4d5d4c",
+       "share": 0.06
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#242726"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 8,
+     "inHero": 5,
+     "radius": 2,
+     "height": 42,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Create workspace",
+      "Open sample comparison",
+      "Reveal changes",
+      "Flip to candidate"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 102,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "body",
+     "mono"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 1829,
+    "margins": {
+     "left": 72,
+     "right": 72
+    },
+    "sections": [
+     {
+      "sel": "section.lens-hero",
+      "tag": "section",
+      "top": 102,
+      "height": 915,
+      "words": 103,
+      "media": 0,
+      "middle": 162,
+      "heading": {
+       "text": "Know what",
+       "size": 130,
+       "tag": "h1"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 89,
+      "fullBleed": false,
+      "footer": true,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.tech-story.lens-story",
+      "tag": "section",
+      "top": 1017,
+      "height": 575,
+      "words": 41,
+      "media": 1,
+      "middle": 272,
+      "heading": {
+       "text": "A change needs",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 86,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.public-footer",
+      "tag": "footer",
+      "top": 1592,
+      "height": 237,
+      "words": 13,
+      "media": 0,
+      "middle": 552,
+      "heading": {
+       "text": "ContractLens",
+       "size": 86,
+       "tag": "strong"
+      },
+      "left": 72,
+      "right": 72,
+      "textLeft": 72,
+      "textRight": 72,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Know what breaks.",
+      "size": 130,
+      "top": 140,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 72,
+      "n": 4
+     },
+     {
+      "x": 832,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 18,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.18,
+    "voidBox": {
+     "x": 480,
+     "y": 420,
+     "w": 480,
+     "h": 480
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 2,
+   "filled": [
+    0.46,
+    0.89
+   ],
+   "motion": {
+    "elements": 8,
+    "css": 7,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 1945,
+     "screens": 1.9,
+     "words": 182,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 2,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 5,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 4,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Know what breaks.",
+     "words": 3,
+     "chars": 17,
+     "lines": 2,
+     "size": 72,
+     "vw": 9.4,
+     "font": "Body",
+     "weight": 600,
+     "tracking": -0.065,
+     "leading": 0.94,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 140,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Know what breaks.",
+     "words": 3,
+     "lines": 2,
+     "size": 72,
+     "font": "Body"
+    },
+    "headings": [
+     {
+      "text": "Know what breaks.",
+      "words": 3,
+      "chars": 17,
+      "lines": 2,
+      "size": 72,
+      "vw": 9.4,
+      "font": "Body",
+      "weight": 600,
+      "tracking": -0.065,
+      "leading": 0.94,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 140,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "A change needs a clear trail.",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Body",
+      "weight": 600,
+      "tracking": -0.045,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 1186,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Start with what shipped.",
+      "words": 4,
+      "chars": 24,
+      "lines": 2,
+      "size": 30,
+      "vw": 3.9,
+      "font": "Body",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.42,
+      "top": 1363,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "ContractLens",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 46.1,
+      "vw": 6,
+      "font": "Body",
+      "weight": 500,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1741,
+      "tag": "strong",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 4,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Body",
+       "share": 0.74,
+       "mono": false
+      },
+      {
+       "family": "Mono",
+       "share": 0.26,
+       "mono": true
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      16,
+      20,
+      36,
+      46,
+      72
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Body",
+      "size": 20,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.8
+     },
+     "measureChars": 53,
+     "max": {
+      "size": 72,
+      "vw": 9.4,
+      "font": "Body",
+      "text": "Know whatbreaks."
+     },
+     "monoShare": 0.26,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "Mono"
+     ],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.13,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f5f5f2",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.13,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#e7ebe4",
+       "top": 592,
+       "hsl": {
+        "h": 94,
+        "s": 0.15,
+        "l": 0.91
+       }
+      },
+      {
+       "color": "#3c1911",
+       "top": 592,
+       "hsl": {
+        "h": 11,
+        "s": 0.56,
+        "l": 0.15
+       }
+      },
+      {
+       "color": "#e5d3c3",
+       "top": 592,
+       "hsl": {
+        "h": 28,
+        "s": 0.4,
+        "l": 0.83
+       }
+      },
+      {
+       "color": "#e5e8e0",
+       "top": 1086,
+       "hsl": {
+        "h": 82,
+        "s": 0.15,
+        "l": 0.89
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#242726",
+       "share": 0.4
+      },
+      {
+       "color": "#303c30",
+       "share": 0.22
+      },
+      {
+       "color": "#626865",
+       "share": 0.17
+      },
+      {
+       "color": "#f5f5f2",
+       "share": 0.08
+      },
+      {
+       "color": "#4d5d4c",
+       "share": 0.06
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#242726"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 8,
+     "inHero": 5,
+     "radius": 2,
+     "height": 42,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Create workspace",
+      "Open sample comparison",
+      "Reveal changes",
+      "Flip to candidate"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 102,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "body",
+     "mono"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 1945,
+    "margins": {
+     "left": 38,
+     "right": 38
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 102,
+      "height": 1599,
+      "words": 144,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Know what",
+       "size": 72,
+       "tag": "h1"
+      },
+      "left": 38,
+      "right": 38,
+      "textLeft": 38,
+      "textRight": 49,
+      "fullBleed": false,
+      "footer": true,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.public-footer",
+      "tag": "footer",
+      "top": 1701,
+      "height": 244,
+      "words": 13,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "ContractLens",
+       "size": 46,
+       "tag": "strong"
+      },
+      "left": 38,
+      "right": 444,
+      "textLeft": 38,
+      "textRight": 444,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Know what breaks.",
+      "size": 72,
+      "top": 140,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 38,
+      "n": 5
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 12,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 3,
+   "filled": [
+    0.62,
+    0.81,
+    1
+   ],
+   "motion": {
+    "elements": 8,
+    "css": 7,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 1990,
+     "screens": 2.4,
+     "words": 182,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 2,
+     "sections": 2,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 5,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 4,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Know what breaks.",
+     "words": 3,
+     "chars": 17,
+     "lines": 2,
+     "size": 70,
+     "vw": 17.9,
+     "font": "Body",
+     "weight": 600,
+     "tracking": -0.065,
+     "leading": 0.94,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 171,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Know what breaks.",
+     "words": 3,
+     "lines": 2,
+     "size": 70,
+     "font": "Body"
+    },
+    "headings": [
+     {
+      "text": "Know what breaks.",
+      "words": 3,
+      "chars": 17,
+      "lines": 2,
+      "size": 70,
+      "vw": 17.9,
+      "font": "Body",
+      "weight": 600,
+      "tracking": -0.065,
+      "leading": 0.94,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 171,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "A change needs a clear trail.",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Body",
+      "weight": 600,
+      "tracking": -0.045,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1235,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Start with what shipped.",
+      "words": 4,
+      "chars": 24,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Body",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1513,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "ContractLens",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Body",
+      "weight": 500,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1796,
+      "tag": "strong",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 4,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Body",
+       "share": 0.74,
+       "mono": false
+      },
+      {
+       "family": "Mono",
+       "share": 0.26,
+       "mono": true
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      13,
+      14,
+      16,
+      18,
+      21,
+      36,
+      70
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Body",
+      "size": 18,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.8
+     },
+     "measureChars": 39,
+     "max": {
+      "size": 70,
+      "vw": 17.9,
+      "font": "Body",
+      "text": "Know whatbreaks."
+     },
+     "monoShare": 0.26,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "Mono"
+     ],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.13,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f5f5f2",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.13,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#e7ebe4",
+       "top": 622,
+       "hsl": {
+        "h": 94,
+        "s": 0.15,
+        "l": 0.91
+       }
+      },
+      {
+       "color": "#3c1911",
+       "top": 622,
+       "hsl": {
+        "h": 11,
+        "s": 0.56,
+        "l": 0.15
+       }
+      },
+      {
+       "color": "#e5d3c3",
+       "top": 622,
+       "hsl": {
+        "h": 28,
+        "s": 0.4,
+        "l": 0.83
+       }
+      },
+      {
+       "color": "#e5e8e0",
+       "top": 1171,
+       "hsl": {
+        "h": 82,
+        "s": 0.15,
+        "l": 0.89
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#242726",
+       "share": 0.4
+      },
+      {
+       "color": "#303c30",
+       "share": 0.22
+      },
+      {
+       "color": "#626865",
+       "share": 0.17
+      },
+      {
+       "color": "#f5f5f2",
+       "share": 0.08
+      },
+      {
+       "color": "#4d5d4c",
+       "share": 0.06
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 5,
+     "radius": 2,
+     "height": 42,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Create workspace",
+      "Open sample comparison",
+      "Reveal changes",
+      "Flip to candidate"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 146,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "body",
+     "mono"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 1990,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "header.public-nav.lens-nav",
+      "tag": "header",
+      "top": 0,
+      "height": 146,
+      "words": 7,
+      "media": 0,
+      "middle": 25,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.lens-hero",
+      "tag": "section",
+      "top": 146,
+      "height": 1026,
+      "words": 103,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Know what",
+       "size": 70,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 24,
+      "textLeft": 20,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": true,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.tech-story.lens-story",
+      "tag": "section",
+      "top": 1171,
+      "height": 584,
+      "words": 41,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "A change needs",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.public-footer",
+      "tag": "footer",
+      "top": 1756,
+      "height": 234,
+      "words": 13,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "ContractLens",
+       "size": 36,
+       "tag": "strong"
+      },
+      "left": 20,
+      "right": 84,
+      "textLeft": 20,
+      "textRight": 84,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Know what breaks.",
+      "size": 70,
+      "top": 171,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 5
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 12,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "font-not-dealt",
+   "width": 1440,
+   "message": "The sheet dealt League Spartan and Figtree, but the page renders Body, Mono.",
+   "fix": "Load the dealt face (the link on the sheet) and put it first in font-family. A build that falls back to a default face lands on the default look."
+  },
+  {
+   "level": "WARN",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Little motion: 8 element(s) moved while the page loaded and scrolled.",
+   "fix": "Give every section an entrance for its parts (not one fade of the whole block) and add one moving picture: a looping clip or a slow move on a photograph."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/Users/anmolshukla/Documents/Codex/2026-11-03/skill-creator-users-anmolshukla-codex-skills-3/work/TechFoundry/contractlens/.taste-skill/inspect/desktop-fold.jpg",
+   "pages": [
+    "/Users/anmolshukla/Documents/Codex/2026-11-03/skill-creator-users-anmolshukla-codex-skills-3/work/TechFoundry/contractlens/.taste-skill/inspect/desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/Users/anmolshukla/Documents/Codex/2026-11-03/skill-creator-users-anmolshukla-codex-skills-3/work/TechFoundry/contractlens/.taste-skill/inspect/tablet-fold.jpg",
+   "pages": [
+    "/Users/anmolshukla/Documents/Codex/2026-11-03/skill-creator-users-anmolshukla-codex-skills-3/work/TechFoundry/contractlens/.taste-skill/inspect/tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/Users/anmolshukla/Documents/Codex/2026-11-03/skill-creator-users-anmolshukla-codex-skills-3/work/TechFoundry/contractlens/.taste-skill/inspect/mobile-fold.jpg",
+   "pages": [
+    "/Users/anmolshukla/Documents/Codex/2026-11-03/skill-creator-users-anmolshukla-codex-skills-3/work/TechFoundry/contractlens/.taste-skill/inspect/mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

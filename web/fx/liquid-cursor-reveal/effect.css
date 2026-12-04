@@ -1,0 +1,27 @@
+.fx-liquid {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.fx-liquid-ink {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(50% 50% 50% 50%);
+  opacity: 0;
+  pointer-events: none;
+  contain: paint;
+  transition: opacity 180ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
+}
+.fx-liquid-ink > * {
+  height: 100%;
+}
+.fx-liquid pre {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fx-liquid-ink {
+    transition: none;
+  }
+}

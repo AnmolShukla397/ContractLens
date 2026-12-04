@@ -1,0 +1,18 @@
+{
+  "entryErrorPixels": 0.0018750000000125056,
+  "reentryErrorPixels": 0.003437499999989768,
+  "idleSettles": true,
+  "stableHitTargets": true,
+  "keyboardToggle": true,
+  "reducedMotion": true,
+  "touchToggle": true,
+  "phoneNoOverflow": true,
+  "workbenchOpens": true,
+  "noPageErrors": true,
+  "localFrameSample": {
+    "frames": 100,
+    "medianMs": 16.699999999999818,
+    "over50ms": 0
+  },
+  "scope": "Local headless Chrome; frame observations are not a guarantee for other hardware."
+}

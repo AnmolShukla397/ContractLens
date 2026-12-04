@@ -1,0 +1,7 @@
+{
+  "id": "contractlens",
+  "name": "ContractLens",
+  "color": "#9c3c34",
+  "description": "Compare OpenAPI contracts and make compatibility changes reviewable.",
+  "port": 8941
+}

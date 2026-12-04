@@ -1,0 +1,2 @@
+import fs from 'node:fs/promises';import {compareContracts,reportMarkdown} from './lib/engine.mjs';
+try{const args=process.argv.slice(2),files=args.filter(a=>!a.startsWith('--'));if(files.length!==2)throw Error('Usage: node cli.mjs baseline.json candidate.json [--markdown]');const r=compareContracts(await fs.readFile(files[0],'utf8'),await fs.readFile(files[1],'utf8'));console.log(args.includes('--markdown')?reportMarkdown(r):JSON.stringify(r,null,2));process.exitCode=r.counts.breaking?1:0}catch(e){console.error(e.message);process.exitCode=2}
