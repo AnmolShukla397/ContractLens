@@ -52,7 +52,23 @@ node cli.mjs examples/baseline.json examples/candidate.json
 node cli.mjs examples/baseline.json examples/candidate.json --markdown > report.md
 ```
 
-The parcel API example intentionally produces four breaking findings and one addition. Two findings can describe different consequences of the same removed response property.
+The included Parcel API pair is a small, reproducible example. From the repository root, run:
+
+```sh
+node cli.mjs examples/baseline.json examples/candidate.json --markdown
+```
+
+It compares version `1.0.0` with `2.0.0` and reports:
+
+| Location | Finding | Why it matters |
+| --- | --- | --- |
+| `GET /health` | Breaking: operation removed | Existing callers can no longer use this documented operation. |
+| `GET /parcels / query:limit` | Breaking: required parameter added | Callers that omit `limit` no longer satisfy the contract. |
+| `GET /parcels / response 200 application/json.status` | Breaking: response guarantee removed | Clients can no longer rely on `status` being present. |
+| `GET /parcels / response 200 application/json.status` | Breaking: response property removed | The candidate schema no longer describes the `status` field. This is a separate finding from the lost required guarantee. |
+| `GET /tracking` | Addition: operation added | This is informational and does not count as a breaking finding. |
+
+The Markdown summary starts with **4 breaking findings · 0 manual-review findings · 1 additions**. The CLI exits with status `1` because at least one breaking finding was detected. The report is a structural check against the supported rules; review its scope statement before treating it as a release decision.
 
 ## Scope and limits
 
